@@ -1,0 +1,62 @@
+{
+  "id": "baldurs-gate-3-light",
+  "label": "Baldur's Gate 3",
+  "mode": "light",
+  "seeds": {
+    "background": "#EDE1C6",
+    "foreground": "#231B13",
+    "primary": "#8C2124",
+    "primaryForeground": "#FBF4E4",
+    "codeForeground": "#6E3514",
+    "sidebar": "#D5C19B",
+    "card": "#F4ECDA",
+    "homeGlow": "#C9953E40",
+    "border": "#9E78348C",
+    "cardBorder": "#8F6A26C2",
+    "link": "#1F4E66",
+    "success": "#2B5D34",
+    "warning": "#8A4E08",
+    "error": "#9E2225",
+    "sidebarStrong": "#CBB489",
+    "cardStrong": "#ECE0C5",
+    "borderStrong": "#856122B8",
+    "cardBorderStrong": "#755218E0"
+  },
+  "syntax": {
+    "comment": "#6D5B44",
+    "punctuation": "#5C4A35",
+    "property": "#7A3B8C",
+    "deleted": "#9E2225",
+    "inserted": "#2B5D34",
+    "tag": "#7A3B8C",
+    "constant": "#8F4710",
+    "number": "#944910",
+    "string": "#2E5E35",
+    "attrName": "#7C4D14",
+    "builtin": "#1F4E66",
+    "operator": "#7A3A28",
+    "variable": "#2E2318",
+    "attrValue": "#2E5E35",
+    "keyword": "#8C2124",
+    "function": "#6E3E12",
+    "className": "#78480E",
+    "regex": "#7A3B8C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-desk-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-parchment-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
