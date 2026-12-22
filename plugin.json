@@ -1,7 +1,7 @@
 {
   "name": "baldurs-gate-3",
   "displayName": "Baldur's Gate 3",
-  "description": "Baldur's Gate 3 Sword Coast Light & Candlelit Obsidian Dark paired theme: animated oak study desk on Home + floating hand-torn parchment/vellum over glowing Faerûn relics in Chat, with crisp burnished-gold borders and item-rarity syntax highlighting.",
+  "description": "Baldur's Gate 3 Sword Coast Light & Dark paired theme: animated oak study desk on Home + hand-torn parchment (Light), authentic chiseled Moonlit Stone Tablet (default Dark), and optional Candlelit Obsidian preset (Dark) in Chat, with crisp antique-gold borders and item-rarity syntax highlighting.",
   "logo": "assets/logo.svg",
-  "version": "1.2.0"
+  "version": "1.3.0"
 }
