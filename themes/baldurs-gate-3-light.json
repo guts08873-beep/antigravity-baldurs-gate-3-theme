@@ -11,7 +11,7 @@
     "sidebar": "#D5C19B",
     "card": "#F4ECDA",
     "homeGlow": "#C9953E40",
-    "border": "#9E78348C",
+    "border": "#9E783462",
     "cardBorder": "#8F6A26C2",
     "link": "#1F4E66",
     "success": "#2B5D34",
@@ -50,11 +50,6 @@
     },
     "chat": {
       "src": "assets/chat-desk-light.svg",
-      "rendering": "auto",
-      "opacity": 1
-    },
-    "chatColumn": {
-      "src": "assets/chat-column-parchment-light.svg",
       "rendering": "auto",
       "opacity": 1
     }

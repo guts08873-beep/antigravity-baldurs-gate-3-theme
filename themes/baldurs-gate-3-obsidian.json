@@ -49,12 +49,7 @@
       "opacity": 1
     },
     "chat": {
-      "src": "assets/chat-desk-dark.svg",
-      "rendering": "auto",
-      "opacity": 1
-    },
-    "chatColumn": {
-      "src": "assets/chat-column-parchment-dark.svg",
+      "src": "assets/chat-desk-obsidian.svg",
       "rendering": "auto",
       "opacity": 1
     }

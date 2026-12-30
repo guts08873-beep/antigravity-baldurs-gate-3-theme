@@ -52,11 +52,6 @@
       "src": "assets/chat-desk-dark.svg",
       "rendering": "auto",
       "opacity": 1
-    },
-    "chatColumn": {
-      "src": "assets/chat-column-stone-dark.svg",
-      "rendering": "auto",
-      "opacity": 1
     }
   }
 }
